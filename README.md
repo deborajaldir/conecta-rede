@@ -114,7 +114,7 @@ A aplicação está organizada em um monorepo (`backend/` e `frontend/`) seguind
 
 ## 🧪 Testes Automatizados e Qualidade
 
-A suíte de testes unitários foi construída com **JUnit 5** e **Mockito** (que isola o repositório) para validar as regras de enquadramento por tipo de acesso (estratégias residencial e industrial) e assegurar que as transições válidas e inválidas da máquina de estados se comportem conforme especificado, prevenindo regressões durante evoluções do código.
+A suíte de testes unitários foi construída com **JUnit 5** e **Mockito** (que isola o repositório no teste do service) para validar as regras de enquadramento de todos os tipos de acesso (residencial, comercial, industrial e geração distribuída), incluindo os valores-limite de potência, e assegurar que todas as transições válidas e inválidas da máquina de estados se comportem conforme especificado, prevenindo regressões durante evoluções do código.
 
 Para executar os testes localmente (requer Java 17):
 
